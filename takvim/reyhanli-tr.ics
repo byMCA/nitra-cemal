@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nitra & Cemal//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nitra-cemal-r-2027
+DTSTAMP:20261225T231338Z
+DTSTART:20271111T160000Z
+DTEND:20271111T200000Z
+SUMMARY;LANGUAGE=tr:Nitra & Cemal düğünü
+LOCATION;LANGUAGE=tr:Melisa Aile Çay Bahçesi ve Kır Düğün Salonu\, 
+ Yenişehir\, Eski Göl Yolu Sk. No: 14\, Reyhanlı\, Hatay
+DESCRIPTION;LANGUAGE=tr:Bu mutlu günümüzde sizi de aramızda görmek i
+ stiyoruz.\nDüğün: 19.00 – 23.00\nHaritada gör: https://maps.app.go
+ o.gl/6xCTMGhVt2cAXao57?g_st=ic
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Nitra & Cemal’in düğününe bir hafta kaldı!
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Yarın Nitra & Cemal’in düğünü var!
+END:VALARM
+END:VEVENT
+END:VCALENDAR

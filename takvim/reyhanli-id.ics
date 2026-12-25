@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nitra & Cemal//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nitra-cemal-r-2027
+DTSTAMP:20261225T231338Z
+DTSTART:20271111T160000Z
+DTEND:20271111T200000Z
+SUMMARY;LANGUAGE=id:Pernikahan Nitra & Cemal
+LOCATION;LANGUAGE=id:Melisa Aile Çay Bahçesi ve Kır Düğün Salonu\, 
+ Yenişehir\, Eski Göl Yolu Sk. No: 14\, Reyhanlı\, Hatay
+DESCRIPTION;LANGUAGE=id:Dengan penuh sukacita\, kami mengundang Anda ke h
+ ari bahagia kami.\nResepsi: 19.00 – 23.00 waktu Turki\nLihat peta: htt
+ ps://maps.app.goo.gl/6xCTMGhVt2cAXao57?g_st=ic
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Satu minggu lagi pernikahan Nitra & Cemal!
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Besok pernikahan Nitra & Cemal!
+END:VALARM
+END:VEVENT
+END:VCALENDAR

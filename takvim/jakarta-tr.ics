@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nitra & Cemal//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nitra-cemal-j-2027
+DTSTAMP:20261225T231338Z
+DTSTART:20270626T010000Z
+DTEND:20270626T070000Z
+SUMMARY;LANGUAGE=tr:Nitra & Cemal düğünü
+LOCATION;LANGUAGE=tr:Pendopo Bangau Kertas\, Jl. Melati Raya No. 26\, Jak
+ arta Selatan
+DESCRIPTION;LANGUAGE=tr:Bu mutlu günümüzde sizi de aramızda görmek i
+ stiyoruz.\nNikâh: 08.00 – 10.00 (Jakarta saati)\nDüğün: 11.00 – 
+ 14.00 (Jakarta saati)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Nitra & Cemal’in düğününe bir hafta kaldı!
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Yarın Nitra & Cemal’in düğünü var!
+END:VALARM
+END:VEVENT
+END:VCALENDAR

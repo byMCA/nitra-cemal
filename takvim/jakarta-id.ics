@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nitra & Cemal//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nitra-cemal-j-2027
+DTSTAMP:20261225T231338Z
+DTSTART:20270626T010000Z
+DTEND:20270626T070000Z
+SUMMARY;LANGUAGE=id:Pernikahan Nitra & Cemal
+LOCATION;LANGUAGE=id:Pendopo Bangau Kertas\, Jl. Melati Raya No. 26\, Jak
+ arta Selatan
+DESCRIPTION;LANGUAGE=id:Dengan penuh sukacita\, kami mengundang Anda ke h
+ ari bahagia kami.\nAkad nikah: 08.00 – 10.00 WIB\nResepsi: 11.00 – 1
+ 4.00 WIB
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Satu minggu lagi pernikahan Nitra & Cemal!
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Besok pernikahan Nitra & Cemal!
+END:VALARM
+END:VEVENT
+END:VCALENDAR

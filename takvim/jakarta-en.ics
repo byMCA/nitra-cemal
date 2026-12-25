@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nitra & Cemal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nitra-cemal-j-2027
+DTSTAMP:20261225T231338Z
+DTSTART:20270626T010000Z
+DTEND:20270626T070000Z
+SUMMARY;LANGUAGE=en:Nitra & Cemal’s wedding
+LOCATION;LANGUAGE=en:Pendopo Bangau Kertas\, Jl. Melati Raya No. 26\, Jak
+ arta Selatan
+DESCRIPTION;LANGUAGE=en:We would love to have you with us on our happy da
+ y.\nCeremony: 08:00 – 10:00 (Jakarta time)\nReception: 11:00 – 14:00
+  (Jakarta time)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Nitra & Cemal’s wedding is in one week!
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Nitra & Cemal’s wedding is tomorrow!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
